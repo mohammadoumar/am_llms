@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# LLaMA-Factory (cloned locally, see README)
+LLaMA-Factory/
+
+# Hugging Face caches
+model_downloads/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
